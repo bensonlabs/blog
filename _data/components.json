@@ -2,9 +2,9 @@
   {
     "name": "projects",
     "repo": "bensonlabs/projects",
-    "version": "v1.0.2",
+    "version": "v1.0.3",
     "asset": "projects-{version}.tar.gz",
-    "sha256": "5c14665a9edb5a17444f18fba8f39ee36ac7976e6c9f69278cfe81103ce72dc3",
+    "sha256": "4bd361a55c751113093865dc79a1122323d4a9ff4ea333a436a5d113a56f842c",
     "path": "projects",
     "wrap": "release"
   },
